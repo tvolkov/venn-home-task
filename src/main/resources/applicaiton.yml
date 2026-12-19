@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: venn-home-task
+  main:
+    banner-mode: "off"
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+velocity:
+  limits:
+    daily-amount: 5000.00
+    weekly-amount: 20000.00
+    daily-count: 3
+  files:
+    input: input.txt
+    output: output.txt
+
+logging:
+  level:
+    ca.venn.velocity: INFO
