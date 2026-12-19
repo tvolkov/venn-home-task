@@ -1,4 +1,4 @@
-package ca.venn;
+package ca.venn.velocity;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
